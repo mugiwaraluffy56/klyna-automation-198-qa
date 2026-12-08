@@ -1,0 +1,9 @@
+name: Automation 198 QA
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  deterministic-failure:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
